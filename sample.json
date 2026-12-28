@@ -1,0 +1,8 @@
+{
+  "constant": 60,
+  "channels": [
+    {"name":"fts","weight":1,"hits":[{"id":"a","revision":2,"rank":1},{"id":"b","revision":1,"rank":3}]},
+    {"name":"vector","weight":1,"hits":[{"id":"b","revision":1,"rank":1}]},
+    {"name":"title","weight":1,"hits":[]}
+  ]
+}
